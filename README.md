@@ -23,7 +23,7 @@ within the field.
 This repository is structured as follows:
 
 ```
-LitReviewAnalysis/
+orthopaedics-literature-review/
 	|--README.md	
 	|--requirements.txt
 	|--LiteratureTaxonomy.csv
